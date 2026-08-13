@@ -134,6 +134,37 @@ MLP provided a useful baseline but showed signs of overfitting.
 BERT demonstrated the potential of transformer-based representations, although it did not outperform LSTM in the implemented regression configuration.
 
 ---
+## Model Evaluation Visualisations
+
+The following visualisations are taken from the original project evaluation and illustrate the dataset characteristics and performance of the MLP, LSTM and BERT models.
+
+### Comic Price Distribution
+
+The target variable is strongly right-skewed, with most comic issues concentrated in the lower price range and relatively few high-priced observations.
+
+![Comic Price Distribution](screenshots/price-distribution-report.png)
+
+### Description Length vs Price
+
+The relationship between description length and comic price is weak, indicating that the amount of text alone is not sufficient for predicting price.
+
+![Text Length vs Price](screenshots/text-length-vs-price-report.png)
+
+### MLP vs LSTM vs BERT Training
+
+Training and validation MAE were monitored to compare learning behaviour across the three deep-learning approaches.
+
+The LSTM demonstrated the strongest overall performance, while the MLP showed signs of overfitting and BERT did not outperform the LSTM in this implementation.
+
+![Model Training MAE](screenshots/model-training-mae-report.png)
+
+### Predicted vs Actual Comic Prices
+
+The predicted-versus-actual comparison illustrates how the three models generalised to unseen comic issues.
+
+The models performed more effectively within the common lower-price range, while rare high-priced comics remained more difficult to predict.
+
+![Predicted vs Actual Prices](screenshots/predicted-vs-actual-report.png)
 
 ## Price Prediction
 
